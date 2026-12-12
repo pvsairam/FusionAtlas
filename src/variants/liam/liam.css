@@ -1,0 +1,83 @@
+/* ===== VERSION A: LIAM STUDIO (Inspired by liambx.com) ===== */
+.variant-liam[data-theme='dark'] {
+  --bg-app: #0c0d10;
+  --bg-surface: #13151a;
+  --bg-surface-subtle: #181b22;
+  --bg-surface-hover: #1f232c;
+  --bg-canvas: #0d0e12;
+  --canvas-dot: #1f232e;
+  --bg-glass: rgba(19, 21, 26, 0.86);
+
+  --border-subtle: #222630;
+  --border-strong: #313746;
+  --border-focus: #1ded83;
+
+  --text-primary: #f3f5f8;
+  --text-secondary: #9ba3b4;
+  --text-muted: #697284;
+  --text-faint: #464e5e;
+
+  /* Signature Liam Electric Mint / Emerald */
+  --accent: #1ded83;
+  --accent-fg: #08120c;
+  --accent-soft: rgba(29, 237, 131, 0.12);
+  --accent-border: rgba(29, 237, 131, 0.36);
+
+  --focus-header-bg: rgba(29, 237, 131, 0.08);
+  --focus-ring: #1ded83;
+  --focus-badge-bg: rgba(29, 237, 131, 0.14);
+  --focus-badge-text: #1ded83;
+
+  --edge-idle: #3e4556;
+  --edge-bridge: #5c657a;
+  --edge-highlight: #1ded83;
+
+  --pk-color: #f5c542;
+  --fk-color: #6ea8fe;
+
+  --card-shadow: 0 2px 6px rgba(0, 0, 0, 0.45), 0 12px 28px -8px rgba(0, 0, 0, 0.55);
+  --card-shadow-focus: 0 0 0 1.5px #1ded83, 0 16px 40px -8px rgba(29, 237, 131, 0.18);
+  --dock-shadow: 0 12px 34px -6px rgba(0, 0, 0, 0.78), 0 0 0 1px rgba(255, 255, 255, 0.08);
+  --popover-shadow: 0 24px 60px -12px rgba(0, 0, 0, 0.85), 0 0 0 1px #313746;
+}
+
+.variant-liam[data-theme='light'] {
+  --bg-app: #f7f8fa;
+  --bg-surface: #ffffff;
+  --bg-surface-subtle: #f4f6f8;
+  --bg-surface-hover: #eceff3;
+  --bg-canvas: #f5f7fa;
+  --canvas-dot: #d6dce5;
+  --bg-glass: rgba(255, 255, 255, 0.9);
+
+  --border-subtle: #e4e8ee;
+  --border-strong: #cfd6e0;
+  --border-focus: #059669;
+
+  --text-primary: #111827;
+  --text-secondary: #4b5563;
+  --text-muted: #6b7280;
+  --text-faint: #9ca3af;
+
+  --accent: #059669;
+  --accent-fg: #ffffff;
+  --accent-soft: rgba(5, 150, 105, 0.1);
+  --accent-border: rgba(5, 150, 105, 0.34);
+
+  --focus-header-bg: rgba(5, 150, 105, 0.07);
+  --focus-ring: #059669;
+  --focus-badge-bg: rgba(5, 150, 105, 0.12);
+  --focus-badge-text: #047857;
+
+  --edge-idle: #b8c2d0;
+  --edge-bridge: #94a3b8;
+  --edge-highlight: #059669;
+
+  --pk-color: #d97706;
+  --fk-color: #2563eb;
+
+  --card-shadow: 0 1px 3px rgba(15, 23, 42, 0.05), 0 8px 20px -6px rgba(15, 23, 42, 0.07);
+  --card-shadow-focus: 0 0 0 1.5px #059669, 0 14px 32px -8px rgba(5, 150, 105, 0.18);
+  --dock-shadow: 0 8px 26px -6px rgba(15, 23, 42, 0.14), 0 0 0 1px rgba(15, 23, 42, 0.07);
+  --popover-shadow: 0 20px 44px -10px rgba(15, 23, 42, 0.16), 0 0 0 1px #cfd6e0;
+}
